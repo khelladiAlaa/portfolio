@@ -1,0 +1,34 @@
+.portfolio-navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #663d1e;
+  color: #f3dfd0;
+  width: 100%;
+
+}
+
+.portfolio-nav-links {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.portfolio-navbar img {
+  width: 120px;
+  margin-left: 60px;
+}
+
+.portfolio-nav-links li a {
+  text-decoration: none;
+  color: #F3E9DC;
+  font-weight: 500;
+  margin: 20px;
+  padding: 20px;
+}
+
+.portfolio-nav-links li a:hover {
+  font-weight: bold;
+
+}

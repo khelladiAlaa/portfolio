@@ -1,0 +1,121 @@
+.portfolio-hero {
+    display: flex;
+    align-items: center;
+    padding: 70px;
+    justify-content: space-between;
+    background-color: #f3dfd0;
+    width: 100%;
+    height: 83vh;
+    position: relative;
+  }
+  
+  .portfolio-hero-content {
+    max-width: 500px;
+    margin-left: 150px;
+  }
+  
+  .portfolio-hero h4 {
+    color: #C08552;
+    margin-bottom: 20px;
+    font-size: 22px;
+  }
+  .portfolio-hero h4 span{
+   color: #663d1e;
+  }
+  
+  .portfolio-hero h1 {
+    font-size: 36px;
+    color: #7a4d2b;
+    font-size: 40px;
+
+  }
+  
+  .highlight {
+    color: #C08552;
+    font-weight: bold;
+  }
+  
+  .portfolio-hero p {
+    margin-top: 20px;
+    font-size: 20px;
+    color: #663d1e;
+    font-weight: bold;
+
+
+  }
+  
+  /* Social Icons */
+  .social-links {
+    margin: 60px ;
+    display:flex;
+    transition: transform 0.3s ease;
+    gap: 30px;
+  }
+  
+  .social-links a {
+    margin-right: 10px;
+    transform: scale(1.2);
+  }
+  
+  .social-links img {
+    width: 30px;
+    height: 30px;
+    transition: 0.3s;
+  }
+  
+  .social-links img:hover {
+    transform: scale(1.1);
+  }
+  .portfolio-button{
+    margin: auto;
+  }
+  
+  /* Call to Action Button */
+  .cta-button {    
+    padding: 12px 24px;
+    background-color: #663d1e;
+    color: #F3E9DC;
+    border: none;
+    border-radius: 25px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+  
+  .cta-button:hover {
+    background-color: #C08552;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2);
+    transform: scale(1.1);
+
+  }
+  .hero-image {
+    margin-right: 150px;
+    display: flex;
+    flex-direction: column; 
+    align-items: center; 
+    justify-content: flex-end; 
+    height: 100%; 
+    position: relative;
+  }
+ 
+  
+.profileImg{
+height: 100%;
+    border-radius: 50px;
+    margin-bottom: 10px;
+
+}
+@keyframes zoomFadeIn {
+  0% {
+    opacity: 0;
+    transform: scale(0.92) translateY(20px);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+.zoom-fade-in {
+  animation: zoomFadeIn 0.7s ease-out both;
+}
